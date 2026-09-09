@@ -66,7 +66,7 @@ add_paragraph(
 )
 add_paragraph(
     document,
-    "Um Ihr Widerrufsrecht auszuüben, müssen Sie uns, Playwing Design SAS, 14 Bis Rue Daru, 75008 Paris, Frankreich, E-Mail: support@mindplus.store, mittels einer eindeutigen Erklärung über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das untenstehende Muster Widerrufsformular verwenden; dies ist jedoch nicht vorgeschrieben."
+    "Um Ihr Widerrufsrecht auszuüben, müssen Sie uns, NEXT MOVE DIGITAL LTD, 2 Cresswell Gardens, F-3, SW5 0BJ, London, Vereinigtes Königreich, E-Mail: support@mindplus.store, mittels einer eindeutigen Erklärung über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das untenstehende Muster Widerrufsformular verwenden; dies ist jedoch nicht vorgeschrieben."
 )
 add_paragraph(
     document,
@@ -86,9 +86,9 @@ add_paragraph(
 )
 
 add_heading(document, "Muster Widerrufsformular")
-add_paragraph(document, "An Playwing Design SAS", bold=True, space_after=2)
-add_paragraph(document, "14 Bis Rue Daru", space_after=2)
-add_paragraph(document, "75008 Paris, Frankreich", space_after=2)
+add_paragraph(document, "An NEXT MOVE DIGITAL LTD", bold=True, space_after=2)
+add_paragraph(document, "2 Cresswell Gardens, F-3", space_after=2)
+add_paragraph(document, "SW5 0BJ, London, Vereinigtes Königreich", space_after=2)
 add_paragraph(document, "E-Mail: support@mindplus.store", space_after=12)
 add_paragraph(
     document,
@@ -103,7 +103,7 @@ add_paragraph(document, "Unterschrift des Verbrauchers bei Mitteilung auf Papier
 add_paragraph(document, "Ort, Datum: ________________________________________________________", space_after=0)
 
 document.core_properties.title = "Widerrufsrecht Mind+"
-document.core_properties.author = "Playwing Design SAS"
+document.core_properties.author = "NEXT MOVE DIGITAL LTD"
 document.core_properties.subject = "Widerrufsrecht und Muster Widerrufsformular"
 document.save(OUTPUT)
 print(OUTPUT)
