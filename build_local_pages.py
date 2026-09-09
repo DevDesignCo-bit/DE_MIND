@@ -96,55 +96,49 @@ def create_page(title, target_name, body):
 
 create_page("Allgemeine Geschäftsbedingungen", "agb.html", """
   <h1>Allgemeine Geschäftsbedingungen</h1>
-  <p class="lead">Diese Allgemeinen Geschäftsbedingungen gelten für die Bestellung und Nutzung des mobilen Dienstes Mind+ von NEXT MOVE DIGITAL LTD.</p>
-  <h2>1. Geltungsbereich und Vertragspartner</h2>
-  <p>Mind+ ist ein mobiler Dienst mit kognitiven Spielen und Übungen. Vertragspartner für den angebotenen Dienst ist NEXT MOVE DIGITAL LTD, 2 Cresswell Gardens, F-3, SW5 0BJ, London, Vereinigtes Königreich. Diese Bedingungen gelten für alle Bestellungen über die Mind+ Bestellseite.</p>
-  <p>Die Nutzung ist nur zulässig, wenn Sie Inhaber des verwendeten Mobilfunkanschlusses beziehungsweise der Prepaid-Karte sind oder mit Zustimmung des Anschlussinhabers handeln.</p>
-  <p>Der Mobilfunkanbieter und gegebenenfalls ein im Bestellvorgang eingesetzter Zahlungsdienstleister ermöglichen die technische Abrechnung über den Mobilfunkanschluss. Der Vertrag über den Mind+ Zugang kommt jedoch ausschließlich zwischen Ihnen und NEXT MOVE DIGITAL LTD zustande. Für den Mobilfunkvertrag und die technische Verfügbarkeit der Mobilfunkabrechnung gelten zusätzlich die Bedingungen Ihres Mobilfunkanbieters.</p>
-  <h2>2. Leistungsbeschreibung</h2>
-  <p>Mind+ stellt für einen Zeitraum von 30 Tagen Zugang zu den verfügbaren kognitiven Spielen und Übungen bereit. Die Inhalte dienen der Unterhaltung und dem spielerischen Training. Sie ersetzen keine medizinische, therapeutische oder fachliche Beratung.</p>
-  <p>Der Umfang der verfügbaren Inhalte kann sich aus technischen, rechtlichen oder betrieblichen Gründen ändern. Eine bestimmte Anzahl von Spielen oder eine ununterbrochene Verfügbarkeit einzelner Inhalte wird nicht zugesagt.</p>
-  <h2>3. Bestellung und Vertragsschluss</h2>
-  <p>Sie bestellen den Dienst, indem Sie „1F“ an die Nummer 46645 senden und den angezeigten Bestellvorgang bestätigen. Vor der Bestätigung werden Preis und wesentliche Informationen zum Dienst angezeigt.</p>
-  <p>Der Vertrag kommt zustande, sobald die Bestellung bestätigt wurde. Nach erfolgreicher Bestellung erhalten Sie Zugang zu den verfügbaren Mind+ Inhalten.</p>
-  <p>Kann der Bestell- oder Abrechnungsvorgang aus technischen Gründen, wegen einer Sperre des Mobilfunkanschlusses oder wegen unzureichenden Prepaid-Guthabens nicht abgeschlossen werden, kommt kein Zugang zustande. Soweit eine erfolgreich bestätigte Bestellung über die Mobilfunkrechnung abgerechnet wurde, bleiben Sie zur Zahlung des bestätigten Betrags verpflichtet.</p>
-  <h2>4. Preis und Abrechnung über die Mobilfunkrechnung</h2>
-  <p>Der Preis für den Zugang beträgt einmalig 10,00 € einschließlich Mehrwertsteuer. Der Zahlungsbetrag wird Ihrem Mobilfunkanschluss belastet und über Ihre Mobilfunkrechnung abgerechnet. Bei Prepaid-Karten wird der Betrag vom vorhandenen Guthaben abgebucht.</p>
-  <p>Auf Ihrer Mobilfunkrechnung kann der Betrag unter der Bezeichnung des jeweiligen Abrechnungs- oder Zahlungsdienstleisters erscheinen. Etwaige Einwendungen gegen Positionen auf Ihrer Mobilfunkrechnung sind innerhalb der mit Ihrem Mobilfunkanbieter vereinbarten Frist an diesen zu richten.</p>
-  <p>Je nach Mobilfunktarif können für die Datenverbindung zusätzliche Kosten Ihres Mobilfunkanbieters entstehen. Diese Kosten sind nicht im Preis von Mind+ enthalten.</p>
-  <p>Wenn für die Bestellung eine SMS, eine Bestätigungsnachricht oder eine mobile Datenverbindung erforderlich ist, können hierfür je nach Tarif zusätzliche Gebühren des Mobilfunkanbieters anfallen. NEXT MOVE DIGITAL LTD erhebt hierfür keine zusätzlichen Gebühren. Bitte informieren Sie sich bei Ihrem Mobilfunkanbieter über mögliche Tarif-, Sperr- oder Verfügungsgrenzen.</p>
-  <h2>5. Einmaliger Kauf ohne Abonnement</h2>
-  <p>Mind+ ist ein einmaliger Kauf. Es gibt kein Abonnement, keine automatische Verlängerung und keine wiederkehrenden Gebühren. Nach Ablauf des Zugangszeitraums erfolgt keine weitere Belastung Ihrer Mobilfunkrechnung, sofern Sie keine neue Bestellung auslösen.</p>
-  <h2>6. Technische Voraussetzungen</h2>
-  <p>Für die Nutzung benötigen Sie ein kompatibles Mobilgerät, eine aktive SIM-Karte und eine Internetverbindung. Die Erreichbarkeit der verwendeten Mobilfunknummer kann für den Bestell- und Abrechnungsvorgang erforderlich sein.</p>
-  <p>Darstellung und Funktionsumfang können je nach Gerät, Browser, Betriebssystem, Netzabdeckung und persönlichen Einstellungen abweichen. Der Dienst ist nur in den Ländern verfügbar, für die die jeweilige Bestellseite angeboten wird.</p>
-  <h2>7. Pflichten der Nutzer</h2>
-  <p>Bitte prüfen Sie die verwendete Mobilfunknummer vor der Bestätigung sorgfältig. Der Anschlussinhaber ist dafür verantwortlich, dass Dritte den Dienst nicht ohne seine Zustimmung über seinen Anschluss bestellen.</p>
-  <p>Bei Verlust, Diebstahl oder Missbrauch des Mobilgeräts oder der SIM-Karte wenden Sie sich unverzüglich an Ihren Mobilfunkanbieter, um den Anschluss oder die Karte sperren zu lassen. Eine missbräuchliche oder rechtswidrige Nutzung des Dienstes ist untersagt.</p>
-  <p>Sie dürfen die Inhalte nur für private Zwecke nutzen. Es ist nicht gestattet, Inhalte von Mind+ ohne unsere Zustimmung zu vervielfältigen, öffentlich zugänglich zu machen, weiterzuverkaufen, zu vermieten oder technische Schutzmaßnahmen zu umgehen. Rechte an Marken, Spielen, Texten, Grafiken und sonstigen Inhalten verbleiben bei NEXT MOVE DIGITAL LTD oder den jeweiligen Rechteinhabern.</p>
-  <h2>8. Sperrung bei Missbrauch</h2>
-  <p>Wenn konkrete Anhaltspunkte für einen Missbrauch, einen unbefugten Zugriff, eine rechtswidrige Nutzung oder eine Gefährdung der technischen Sicherheit bestehen, können wir den Zugang vorübergehend sperren oder angemessene Schutzmaßnahmen treffen. Soweit erforderlich, können dabei die zuständigen Mobilfunk- oder Zahlungsdienstleister informiert werden. Gesetzliche Pflichten zur Auskunft oder Weitergabe von Daten bleiben unberührt.</p>
-  <h2>9. Verfügbarkeit und Änderungen</h2>
-  <p>Wir bemühen uns um eine hohe Verfügbarkeit des Dienstes. Wartungsarbeiten, Störungen bei Telekommunikationsnetzen, höhere Gewalt oder notwendige Sicherheitsmaßnahmen können jedoch zu vorübergehenden Einschränkungen führen.</p>
-  <p>NEXT MOVE DIGITAL LTD kann den Dienst weiterentwickeln und Inhalte oder technische Funktionen anpassen, soweit dies für die Nutzer zumutbar ist und die vereinbarte Kernleistung nicht wesentlich beeinträchtigt wird.</p>
-  <h2>10. Haftung</h2>
-  <p>Für Schäden haften wir unbeschränkt bei Vorsatz, grober Fahrlässigkeit sowie bei Verletzung von Leben, Körper oder Gesundheit. Im Übrigen haften wir bei einfacher Fahrlässigkeit nur bei Verletzung wesentlicher Vertragspflichten und nur auf den vorhersehbaren, vertragstypischen Schaden. Gesetzliche Ansprüche bleiben unberührt.</p>
-  <h2>11. Datenschutz</h2>
-  <p>Informationen zur Verarbeitung personenbezogener Daten finden Sie in unserer <a href="datenschutz.html">Datenschutzrichtlinie</a>. Daten, die für Bestellung, Abrechnung, Support, Betrugsprävention und den technischen Betrieb erforderlich sind, werden nur im Rahmen der geltenden Datenschutzvorschriften verarbeitet.</p>
-  <h2>12. Kontakt und Beschwerden</h2>
-  <p>Bei Fragen zur Bestellung, zum Zugang oder zur Abrechnung erreichen Sie den Support unter <a href="mailto:support@mindplus.store">support@mindplus.store</a>. Bitte geben Sie, soweit vorhanden, die verwendete Mobilfunknummer und Transaktionsdaten an, damit wir Ihr Anliegen prüfen können.</p>
-  <h2>13. Änderungen dieser Bedingungen</h2>
-  <p>Diese Bedingungen können angepasst werden, wenn dies aufgrund geänderter Rechtslage, Sicherheitsanforderungen oder einer Weiterentwicklung des Dienstes erforderlich ist. Für eine bereits abgeschlossene einmalige Bestellung gilt die zum Zeitpunkt der Bestellung bereitgestellte Fassung.</p>
-  <h2>14. Widerrufsrecht</h2>
-  <p>Informationen zu Ihrem gesetzlichen Widerrufsrecht sowie ein Muster Widerrufsformular stehen als Dokument zum Herunterladen bereit.</p>
-  <p class="lead"><a href="Widerrufsrecht-Mindplus.docx" download>Widerrufsrecht herunterladen</a></p>
+  <h2>1. Vertragsbeziehungen und Haftung</h2>
+  <p>Mind+ ist ein mobiler Dienst mit kognitiven Spielen und Übungen. Playwing bietet Mind+ als Anbieter des Dienstes an. Durch die Nutzung von Mind+ kommt ein Vertragsverhältnis über den Mind+ Zugang zwischen Ihnen und Playwing zustande.</p>
+  <p>Playwing behält sich vor, den Dienst weiterzuentwickeln, technische Funktionen anzupassen oder einzelne Inhalte zu ändern, soweit dies für die Nutzer zumutbar ist. Eine ununterbrochene und fehlerfreie Verfügbarkeit kann insbesondere bei Wartungsarbeiten, Netzstörungen oder höherer Gewalt nicht gewährleistet werden. Gesetzliche unabdingbare Haftungsansprüche bleiben unberührt.</p>
+  <p>Der Zahlungsbetrag wird über Ihren Mobilfunkanbieter oder einen im Bestellvorgang eingesetzten Zahlungsdienstleister abgerechnet. Diese Unternehmen ermöglichen die technische Abwicklung der Zahlung und werden dadurch nicht Vertragspartner für den Mind+ Zugang. Für Ihren Mobilfunkvertrag gelten ergänzend die Bedingungen Ihres Mobilfunkanbieters.</p>
+  <p>Playwing haftet nicht für eine missbräuchliche Nutzung Ihres Mobiltelefons oder Ihrer SIM-Karte durch Dritte, sofern Playwing den Missbrauch nicht zu vertreten hat.</p>
+  <h2>2. Zahlbetrag und Kosten</h2>
+  <p>Der zu zahlende Betrag für den Mind+ Zugang beträgt einmalig 10,00 € einschließlich Mehrwertsteuer. Es handelt sich um einen einmaligen Kauf ohne Abonnement, automatische Verlängerung oder wiederkehrende Gebühren.</p>
+  <p>Wenn im Rahmen der Bestellung das Senden einer SMS erforderlich ist, können hierfür zusätzliche Gebühren Ihres Mobilfunkanbieters anfallen. Bei der Nutzung über das mobile Internet können außerdem Kosten für die Datenverbindung entstehen. Diese Kosten sind nicht im Preis von Mind+ enthalten.</p>
+  <h2>3. Sperrung</h2>
+  <p>Soweit Tatsachen bekannt werden, die auf eine missbräuchliche, rechtswidrige oder sicherheitsgefährdende Nutzung von Mind+ schließen lassen, behält sich Playwing das Recht vor, betroffene Nutzer für die weitere Nutzung des Dienstes unverzüglich zu sperren und, soweit erforderlich, den zuständigen Mobilfunkanbieter oder andere betroffene Dritte zu informieren.</p>
+  <p>Playwing gibt personenbezogene Daten ohne Ihre Zustimmung nicht weiter, es sei denn, es besteht eine gesetzliche, behördliche oder gerichtliche Pflicht hierzu oder die Weitergabe ist zur Vertragsdurchführung erforderlich.</p>
+  <h2>4. Allgemeine Hinweise für die Nutzung</h2>
+  <p>Durch die Verwendung unterschiedlicher mobiler Internet-Browser sowie aufgrund individueller Geräte- und Softwareeinstellungen kann es bei der Darstellung der Inhalte zu Abweichungen kommen.</p>
+  <p>Mind+ ist nur in den Ländern verfügbar, für die die jeweilige Bestellseite angeboten wird. Eine Nutzung aus anderen Ländern ist nicht vorgesehen. Playwing übernimmt keine Haftung dafür, dass die Nutzung von Mind+ in jedem Land geeignet, möglich oder rechtlich zulässig ist.</p>
+  <p>Sie bleiben dafür verantwortlich, dass die Abrechnung über Ihren Mobilfunkanschluss bei Fälligkeit möglich ist. Die Nutzung kann durch individuelle Verfügungsrahmen, Sperren oder Tarifbeschränkungen Ihres Mobilfunkanbieters eingeschränkt oder ausgeschlossen sein. Sollte eine bestätigte Zahlung nicht erfolgreich abgerechnet werden können, bleiben Sie zur Zahlung des erworbenen Mind+ Zugangs verpflichtet.</p>
+  <h2>5. Besondere Hinweise für die Nutzung</h2>
+  <p>Für die Nutzung von Mind+ und die Bestellung per SMS muss Ihr Mobiltelefon beziehungsweise Ihre SIM-Karte erreichbar sein. Der Bestellvorgang startet durch das Senden von „1F“ an die Nummer 46645 und die anschließende Bestätigung nach den angezeigten Anweisungen.</p>
+  <p>Mit Durchführung des Bestellvorgangs erklären Sie sich damit einverstanden, dass der bestätigte Zahlungsbetrag über Ihren Mobilfunkanbieter eingezogen wird. Der Mobilfunkanbieter stellt Ihnen den Betrag zusammen mit den sonstigen Beträgen aus der Nutzung Ihres Mobiltelefons oder Ihrer SIM-Karte in Rechnung. Der Betrag kann auf der Mobilfunkrechnung unter der Bezeichnung eines Zahlungs- oder Abrechnungsdienstleisters erscheinen. Einwendungen gegen Rechnungspositionen müssen innerhalb der mit Ihrem Mobilfunkanbieter vereinbarten Frist erfolgen. Anliegen zum Mind+ Zugang sind direkt mit Playwing zu klären.</p>
+  <p>Bitte geben Sie die verwendete Mobilfunknummer sorgfältig ein und überprüfen Sie vor der Bestätigung deren Korrektheit. Als Anschlussinhaber sind Sie dafür verantwortlich, dass keine andere Person Mind+ über Ihr Mobiltelefon oder Ihre SIM-Karte ohne Ihr Einverständnis nutzt. Stellen Sie den Verlust oder die missbräuchliche Verwendung Ihres Mobiltelefons oder Ihrer SIM-Karte fest, veranlassen Sie zu Ihrer Sicherheit unverzüglich eine Sperrung bei Ihrem Mobilfunkanbieter.</p>
+  <p>Sie dürfen Mind+ nur nutzen, wenn Sie Inhaber des entsprechenden Mobilfunkvertrags oder unbeschränkt geschäftsfähiger Inhaber der jeweiligen Prepaid-Karte sind oder mit Zustimmung einer solchen Person handeln. Jede missbräuchliche Nutzung ist untersagt und kann strafbar sein.</p>
+  <h2>6. Datenschutz</h2>
+  <p>Der Schutz Ihrer personenbezogenen Daten ist Playwing wichtig. Playwing behandelt die im Rahmen von Mind+ anvertrauten Daten entsprechend den geltenden Datenschutzbestimmungen vertraulich.</p>
+  <p>Weitere Informationen über die Verarbeitung Ihrer personenbezogenen Daten finden Sie in der <a href="datenschutz.html">Datenschutzrichtlinie</a>.</p>
+  <h2>7. Sonstiges</h2>
+  <p>Mind+ und diese Allgemeinen Geschäftsbedingungen unterliegen einer ständigen Weiterentwicklung und können daher künftig angepasst oder ergänzt werden. Für eine bereits abgeschlossene Bestellung gilt die zum Zeitpunkt der Bestellung bereitgestellte Fassung dieser Bedingungen.</p>
+  <h2>8. Widerrufsrecht für Deutschland</h2>
+  <p>Soweit es sich nicht um Verträge zur Nutzung einer einzelnen von Ihnen hergestellten Telefon-, Internet- oder Telefaxverbindung handelt, steht Ihnen ein Widerrufsrecht nach folgenden Maßgaben zu.</p>
+  <h3>Widerrufsrecht</h3>
+  <p>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses. Um Ihr Widerrufsrecht auszuüben, müssen Sie uns, Playwing, 2 Cresswell Gardens, F-3, SW5 0BJ, London, Vereinigtes Königreich, E-Mail: <a href="mailto:support@mindplus.store">support@mindplus.store</a>, mittels einer eindeutigen Erklärung, zum Beispiel mit einem per Post versandten Brief oder einer E-Mail, über Ihren Entschluss informieren, diesen Vertrag zu widerrufen. Sie können dafür das untenstehende Muster Widerrufsformular verwenden; dies ist jedoch nicht vorgeschrieben. Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.</p>
+  <h3>Folgen des Widerrufs</h3>
+  <p>Wenn Sie diesen Vertrag widerrufen, erstatten wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten, soweit solche angefallen sind, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag, an dem die Mitteilung über Ihren Widerruf bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart. Ihnen entstehen wegen dieser Rückzahlung keine Entgelte.</p>
+  <h3>Muster Widerrufsformular</h3>
+  <p>An<br />Playwing<br />2 Cresswell Gardens, F-3<br />SW5 0BJ, London, Vereinigtes Königreich<br />E-Mail: <a href="mailto:support@mindplus.store">support@mindplus.store</a></p>
+  <p>Hiermit widerrufe ich den von mir abgeschlossenen Vertrag über die Bereitstellung des Mind+ Zugangs.</p>
+  <p>Bestellt am: ________________________________________________<br />Name des Verbrauchers: _______________________________________<br />Anschrift des Verbrauchers: ____________________________________<br />_____________________________________________________________<br /><br />Unterschrift des Verbrauchers bei Mitteilung auf Papier: __________________<br /><br />Ort, Datum: _________________________________________________</p>
+  <p class="lead"><a href="Widerrufsrecht-Mindplus.docx" download>Widerrufsrecht als Dokument herunterladen</a></p>
 """)
 
 create_page("Datenschutzrichtlinie", "datenschutz.html", """
   <h1>Datenschutzrichtlinie</h1>
   <p class="lead">Der Schutz Ihrer personenbezogenen Daten ist Mind+ wichtig. Diese Datenschutzrichtlinie erläutert, welche Daten wir bei der Bestellung und Nutzung des Dienstes verarbeiten.</p>
   <h2>1. Verantwortlicher</h2>
-  <p>Verantwortlicher für die Verarbeitung personenbezogener Daten im Zusammenhang mit Mind+ ist NEXT MOVE DIGITAL LTD, 2 Cresswell Gardens, F-3, SW5 0BJ, London, Vereinigtes Königreich. Bei Fragen zum Datenschutz erreichen Sie uns unter <a href="mailto:support@mindplus.store">support@mindplus.store</a>.</p>
+  <p>Verantwortlicher für die Verarbeitung personenbezogener Daten im Zusammenhang mit Mind+ ist Playwing, 2 Cresswell Gardens, F-3, SW5 0BJ, London, Vereinigtes Königreich. Bei Fragen zum Datenschutz erreichen Sie uns unter <a href="mailto:support@mindplus.store">support@mindplus.store</a>.</p>
   <h2>2. Datenquellen und Datenkategorien</h2>
   <p>Wir verarbeiten Daten, die Sie uns bei der Bestellung, Nutzung oder Kontaktaufnahme mitteilen, sowie Daten, die technisch bei der Nutzung entstehen. Bei einer Bestellung über den Mobilfunkanschluss erhalten wir die für die Durchführung der Bestellung erforderlichen Angaben über den jeweiligen Mobilfunk- oder Abrechnungsweg.</p>
   <p>Je nach Nutzung können dies insbesondere die verwendete Mobilfunknummer, Transaktions- und Abrechnungsdaten, der Bestellzeitpunkt, der Status der Bestellung, Kontaktdaten aus Ihrer Anfrage, Geräte- und Browserinformationen, IP-Adresse sowie technische Protokolldaten sein. Inhalte, die Sie im Rahmen des Dienstes aufrufen, können verarbeitet werden, soweit dies zur Bereitstellung und Verbesserung der Funktion erforderlich ist.</p>
@@ -202,7 +196,7 @@ create_page("Widerrufsrecht", "widerrufsrecht.html", """
 (ROOT / "impressum.html").write_text(shell("Impressum", """
   <h1>Impressum</h1>
   <h2>Diensteanbieter</h2>
-  <p>NEXT MOVE DIGITAL LTD<br />2 Cresswell Gardens, F-3<br />SW5 0BJ London<br />Vereinigtes Königreich</p>
+  <p>Playwing<br />2 Cresswell Gardens, F-3<br />SW5 0BJ London<br />Vereinigtes Königreich</p>
   <h2>Kontakt</h2>
   <p>E-Mail: <a href="mailto:support@mindplus.store">support@mindplus.store</a></p>
   <h2>Umsatzsteuer-ID</h2>
